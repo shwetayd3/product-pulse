@@ -71,3 +71,21 @@ Early-stage teams need to understand how users behave (who signs up, where they 
 - `POST /events` accepts a single event or a batch, validated against a schema
 - Requests require an API key
 - Invalid events return clear error messages
+
+## 6. Success metrics
+ 
+| Metric | Target |
+|---|---|
+| Time from `git clone` to populated dashboard | < 5 minutes |
+| Metric accuracy vs. hand-computed fixture dataset | 100% match in tests |
+| Dashboard p95 query latency at 1M events | < 2 seconds |
+| Test coverage on metric logic | > 90% |
+| Documentation: every metric has a definition and an example | 100% |
+ 
+## 7. Scope by release
+ 
+| Release | Scope |
+|---|---|
+| **MVP** | Seed generator, events/users schema, DAU/WAU/MAU and funnel endpoints, basic dashboard |
+| **v1** | Retention cohorts, churn, segment filters, tests, CI, Docker Compose |
+| **v2** | Event ingestion API with API keys, CSV upload, anomaly flags (e.g. DAU drops > 20% week over week) |
